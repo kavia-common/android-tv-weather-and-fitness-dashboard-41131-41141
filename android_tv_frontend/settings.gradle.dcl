@@ -43,7 +43,7 @@ defaults {
         compileSdk = 34
         minSdk = 30
 
-        // Enable Compose for libraries too, in case we move UI to libs later
+        // Enable Compose for libraries too
         compose {
             enabled = true
         }

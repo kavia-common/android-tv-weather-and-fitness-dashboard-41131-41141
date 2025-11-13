@@ -11,6 +11,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
 import org.example.app.ui.theme.TvAppTheme
 
 /**
@@ -55,5 +56,17 @@ fun App() {
             text = "Android TV Compose App • Placeholder",
             style = MaterialTheme.typography.headlineMedium
         )
+    }
+}
+
+/**
+ * PUBLIC_INTERFACE
+ * Preview of the App composable for design-time verification.
+ */
+@Preview(showBackground = true)
+@Composable
+fun AppPreview() {
+    TvAppTheme {
+        App()
     }
 }
