@@ -20,12 +20,23 @@ androidApplication {
         // Navigation Compose (explicit version)
         implementation("androidx.navigation:navigation-compose:2.8.3")
 
-        // AndroidX TV Compose artifacts (correct published coordinates)
-        implementation("androidx.tv:tv-foundation:1.0.0-alpha12")
-        implementation("androidx.tv:tv-material:1.0.0-alpha12")
-        // Note: If these coordinates are unavailable in your environment, comment them out
-        // and use the following alternative stable artifacts available on Google Maven:
-        // implementation("androidx.tv:tv-material3:1.0.0-alpha10")
-        // implementation("androidx.tv:tv-ui:1.0.0-alpha10")
+        // Unit test dependencies (JUnit 5)
+        testImplementation("org.junit.jupiter:junit-jupiter-api:5.11.3")
+        testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine:5.11.3")
+        testImplementation("org.jetbrains.kotlin:kotlin-test:2.0.21")
+
+        // Note: TV-specific Compose artifacts removed to avoid unresolved dependencies in this environment.
+        // When available, prefer official AndroidX TV Compose artifacts (e.g., tv-material3, tv-foundation/ui).
+        // For now, core Material3 + Foundation are sufficient for this module to compile.
+    }
+
+    // Configure unit test options for JUnit Platform
+    testOptions {
+        unitTests {
+            // Use JUnit Platform for JUnit 5 tests
+            all {
+                useJUnitPlatform = true
+            }
+        }
     }
 }

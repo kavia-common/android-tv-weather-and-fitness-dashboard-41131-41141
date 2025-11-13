@@ -1,6 +1,8 @@
 pluginManagement {
     repositories {
+        // Keep both Google and Maven Central available for plugins and dependencies
         google()
+        mavenCentral()
         gradlePluginPortal()
     }
 }

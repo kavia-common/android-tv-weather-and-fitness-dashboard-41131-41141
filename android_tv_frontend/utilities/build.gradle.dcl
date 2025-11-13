@@ -4,4 +4,12 @@ androidLibrary {
     dependencies {
         api(project(":list"))
     }
+
+    testOptions {
+        unitTests {
+            all {
+                failOnNoDiscoveredTests = false
+            }
+        }
+    }
 }
