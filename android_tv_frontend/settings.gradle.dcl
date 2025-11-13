@@ -15,13 +15,14 @@ include("app")
 include("list")
 include("utilities")
 
+// Declarative defaults kept minimal and within supported keys only
 defaults {
     androidApplication {
         jdkVersion = 17
         compileSdk = 34
         minSdk = 30
 
-        // Enable Compose globally for androidApplication modules
+        // Enable Compose for application modules
         compose {
             enabled = true
         }
@@ -29,13 +30,6 @@ defaults {
         versionCode = 1
         versionName = "0.1"
         applicationId = "org.gradle.experimental.android.app"
-
-        testing {
-            dependencies {
-                implementation("org.junit.jupiter:junit-jupiter:5.10.2")
-                runtimeOnly("org.junit.platform:junit-platform-launcher")
-            }
-        }
     }
 
     androidLibrary {
@@ -43,16 +37,9 @@ defaults {
         compileSdk = 34
         minSdk = 30
 
-        // Enable Compose for libraries too
+        // Enable Compose for library modules
         compose {
             enabled = true
-        }
-
-        testing {
-            dependencies {
-                implementation("org.junit.jupiter:junit-jupiter:5.10.2")
-                runtimeOnly("org.junit.platform:junit-platform-launcher")
-            }
         }
     }
 }
