@@ -1,19 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Simple placeholder TV banner (will be replaced with proper asset later) -->
+<!-- Simple placeholder TV banner using brand colors. 320x180 recommended by Android TV. -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background -->
     <item>
         <shape android:shape="rectangle">
-            <solid android:color="#20232A"/>
+            <solid android:color="@color/background_dark"/>
         </shape>
     </item>
+
+    <!-- Brand pill centered -->
     <item
         android:width="320dp"
         android:height="180dp"
         android:gravity="center">
         <shape android:shape="rectangle">
-            <corners android:radius="8dp"/>
-            <solid android:color="#3b82f6"/>
-            <stroke android:width="2dp" android:color="#ffffff"/>
+            <corners android:radius="12dp"/>
+            <solid android:color="@color/primary_brand"/>
+            <stroke android:width="2dp" android:color="@color/text_on_dark"/>
         </shape>
     </item>
 </layer-list>

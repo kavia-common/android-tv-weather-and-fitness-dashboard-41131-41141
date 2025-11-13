@@ -11,6 +11,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import org.example.app.ui.theme.TvAppTheme
 
 /**
  * PUBLIC_INTERFACE
@@ -22,13 +23,16 @@ class MainActivity : ComponentActivity() {
 
     /**
      * PUBLIC_INTERFACE
-     * onCreate initializes the Compose UI content using Material3.
+     * onCreate initializes the Compose UI content using Material3 with our TV theme.
      */
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContent {
-            MaterialTheme {
-                Surface(modifier = Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
+            TvAppTheme {
+                Surface(
+                    modifier = Modifier.fillMaxSize(),
+                    color = MaterialTheme.colorScheme.background
+                ) {
                     App()
                 }
             }
@@ -47,6 +51,9 @@ fun App() {
         modifier = Modifier.fillMaxSize(),
         contentAlignment = Alignment.Center
     ) {
-        Text(text = "Android TV Compose App • Placeholder")
+        Text(
+            text = "Android TV Compose App • Placeholder",
+            style = MaterialTheme.typography.headlineMedium
+        )
     }
 }

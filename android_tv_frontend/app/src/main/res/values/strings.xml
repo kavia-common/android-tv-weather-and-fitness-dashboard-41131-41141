@@ -1,3 +1,20 @@
 <resources>
-    <string name="app_name">Sample Declarative Gradle Android App</string>
+    <string name="app_name">TV Weather &amp; Fitness</string>
+
+    <!-- Common -->
+    <string name="label_ok">OK</string>
+    <string name="label_back">Back</string>
+
+    <!-- Weather -->
+    <string name="weather_title">Weather</string>
+    <string name="weather_current_conditions">Current Conditions</string>
+    <string name="weather_hourly_forecast">Hourly Forecast</string>
+    <string name="weather_weekly_overview">Weekly Overview</string>
+
+    <!-- Fitness -->
+    <string name="fitness_title">Fitness</string>
+    <string name="fitness_workouts">Workouts</string>
+    <string name="fitness_start">Start</string>
+    <string name="fitness_stop">Stop</string>
+    <string name="fitness_timer">Timer</string>
 </resources>

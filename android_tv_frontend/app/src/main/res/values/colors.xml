@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Style guide colors -->
+    <color name="primary_brand">#3B82F6</color>
+    <color name="secondary_muted">#64748B</color>
+    <color name="success_accent">#06B6D4</color>
+    <color name="error_red">#EF4444</color>
+
+    <color name="background_light">#FAFAFA</color>
+    <color name="text_primary">#111827</color>
+
+    <color name="background_dark">#0B0F14</color>
+    <color name="surface_dark">#0F141A</color>
+    <color name="text_on_dark">#E5E7EB</color>
+
+    <color name="outline">#334155</color>
+</resources>

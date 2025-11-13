@@ -1,6 +1,23 @@
 androidApplication {
     namespace = "org.example.app"
 
+    // Ensure unit tests don't fail when none are discovered (module has no JVM tests)
+    tasks {
+        withType("org.gradle.api.tasks.testing.Test") {
+            // Gradle Kotlin API: Test::class.java is not available in declarative file,
+            // so we use the FQCN string for withType
+            configureEach {
+                it.setProperty("failOnNoMatchingTests", false)
+                it.setProperty("failOnNoTests", false)
+                // useJUnitPlatform when available
+                val useJUnitPlatform = it::class.java.methods.firstOrNull { m -> m.name == "useJUnitPlatform" && m.parameterCount == 0 }
+                if (useJUnitPlatform != null) {
+                    useJUnitPlatform.invoke(it)
+                }
+            }
+        }
+    }
+
     dependencies {
         // Existing dependencies
         implementation("org.apache.commons:commons-text:1.11.0")
