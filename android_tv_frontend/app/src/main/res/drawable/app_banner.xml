@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple placeholder TV banner (will be replaced with proper asset later) -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#20232A"/>
+        </shape>
+    </item>
+    <item
+        android:width="320dp"
+        android:height="180dp"
+        android:gravity="center">
+        <shape android:shape="rectangle">
+            <corners android:radius="8dp"/>
+            <solid android:color="#3b82f6"/>
+            <stroke android:width="2dp" android:color="#ffffff"/>
+        </shape>
+    </item>
+</layer-list>
